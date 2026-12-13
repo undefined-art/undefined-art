@@ -1,75 +1,49 @@
-> "Simplicity is prerequisite for reliability."
-> Edsger W. Dijkstra
+# Monulph
 
-## About
+### Senior Frontend Engineer
 
-Senior Frontend Engineer with 5+ years of experience building scalable web applications. I focus on performance, clean architecture and long-term maintainability.
+Legacy code, heavy tables, a roadmap that can't stop: that's where I do my best work. For 5+ years I've been building web applications, and I like the problems other people postpone.
 
-I design frontend systems that stay stable as the product and team grow. My work covers architecture, performance and developer experience.
+I ship features, speed things up and leave the codebase better than I found it.
 
-## Technical Expertise
+## What I Bring
 
-### Frontend Architecture
+- **Product ownership.** Features end to end in complex B2B domains: multi-currency billing, campaign workflows, analytics.
+- **Incremental modernization.** Paying down architectural debt while the roadmap keeps moving.
+- **Performance.** Data-dense interfaces that stay responsive under real-world load.
+- **Production health.** Triage, dependency hygiene and upgrades before they become urgent.
+- **Developer leverage.** Guardrails and docs that make the right way the easy way.
 
-- React with Concurrent Rendering and Suspense
-- Next.js with SSR, SSG, ISR and Edge Runtime
-- TypeScript in strict mode with advanced generics
-- State management with Redux, Zustand and server-state separation
-- Modular frontend architecture with domain boundaries
-- Design systems and reusable component libraries
+## Technology Landscape
 
-### Performance Engineering
-
-- Core Web Vitals optimization in production environments
-- Code splitting and dynamic imports
-- Rendering optimization and memoization strategies
-- Bundle analysis and performance budgets
-- Profiling and runtime monitoring
-
-### Backend and APIs
-
-- Node.js services for frontend integration
-- REST and GraphQL APIs
-- Contract-first API design
-- Authentication and authorization flows
-- Integration with large-scale APIs
-
-### Infrastructure and Tooling
-
-- CI/CD pipelines for automated builds and deployments
-- Docker environments for consistent development
-- GitHub Actions for automation
-- Monorepos with Turborepo and Nx
-- ESLint, Prettier and automated testing
+- **Core:** TypeScript, React 19, Next.js
+- **State and forms:** Redux Toolkit, React Hook Form
+- **Experience layer:** Tailwind CSS, SCSS, Radix UI, ECharts, i18next
+- **Quality assurance:** Vitest, Testing Library, Playwright, Cypress
+- **Delivery pipeline:** Vite, Bun, Oxlint, Docker, GitHub Actions, semantic-release
+- **Observability:** Sentry, Datadog
 
 ## Engineering Principles
 
-- Write code that scales with the team size
-- Prefer simple solutions over complex abstractions
-- Strong typing reduces production errors
-- Measure performance before optimizing code
-- Treat performance as a product requirement
-- Improve developer experience to increase delivery speed
+- **Simplicity is a strategic asset.** Every abstraction must justify its total cost of ownership.
+- **Evidence over intuition.** Measure, prioritize, optimize, and measure again.
+- **Evolution over revolution.** Incremental migration de-risks transformation and keeps value flowing.
+- **Design for organizational scale.** Clear boundaries let teams move independently without drifting apart.
 
-## System Design Focus
+## Strategic Roadmap
 
-- Frontend architecture for large applications
-- Separation of server-state and client-state
-- Scalable component abstractions
-- Shared code ownership across teams
-- Platform decisions with a focus on performance
+- **Deeper frontend craft:** well-defined domain boundaries and shared design systems as a force multiplier across teams.
+- **Raising the bar:** thorough code reviews and knowledge sharing that make the whole team stronger.
+- **AI-augmented engineering:** delegating routine work to coding agents while keeping the quality bar uncompromised.
+- **Beyond the browser:** maturing React Native and Go side projects into products people rely on.
 
-## Current Focus
+## Let's Connect
 
-- High-performance React platforms
-- Frontend system design
-- Scalable design systems
-- Architecture reviews and technical leadership
+Open to conversations with product teams building complex platforms, where code quality and performance are competitive advantages rather than afterthoughts.
 
-## Collaboration
+---
 
-Interested in working with:
+<sub>Away from the keyboard: peace, a fireplace, books, silence.</sub>
 
-- Product teams building complex platforms
-- Projects that require strong frontend architecture
-- Teams that value performance and engineering quality
+> "Simplicity is prerequisite for reliability."
+> Edsger W. Dijkstra
